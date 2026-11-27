@@ -30,7 +30,7 @@ controller, and ArUco marker detection for vision-based hover.
 **ArUco** (`aruco/aruco_step3.py`)
 
 - Dictionary: `DICT_4X4_50`, `marker_0.png` is marker id 0
-- `CAM_INDEX = 0`, `GRID_STEP = 50` px, `DEADBAND = 20` px
+- `GRID_STEP = 50` px, `DEADBAND = 20` px
 
 **ROS2 node** (`pixhawk_bridge/mavlink_node.py`)
 
